@@ -2,11 +2,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Style+Script&display=swap');
 
 body {
-  background-color: #dad7cd; /* Set the background color */
+  background-color: #e9ecef; /* Set the background color */
 }
 
 .card {
-  background-color: #a3b18a; /* Set the card color */
+  background-color: #ced4da; /* Set the card color */
   border-radius: 0.5rem; /* Add rounded corners */
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
   padding: 1.5rem; /* Add padding inside the card */

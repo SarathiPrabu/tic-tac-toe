@@ -13,7 +13,7 @@ function Square({ value, onSquareClick, highlight }: SquareProps) {
   return (
     <button
       className={`w-16 h-16 border-[1px] border-gray-500 flex items-center justify-center text-2xl 
-      font-bold ${!highlight ? 'hover:bg-[#b1be9c]' : ''} focus:outline-none ${highlight ? 'bg-[#3a5a40]' : ''
+      font-bold ${!highlight ? 'hover:bg-[#6c757d]' : ''} focus:outline-none ${highlight ? 'bg-[#e9ecef]' : ''
         } `}
       onClick={onSquareClick}>
       <span className={`fade-in ${value ? 'visible' : 'invisible'} font-script`}>{value}</span>
@@ -55,7 +55,7 @@ export default function Board() {
 
   return (
     <div className="flex flex-col items-center mt-10">
-      <div className="card w-80 shadow-2xl p-6 bg-[#a3b18a] rounded-lg">
+      <div className="card w-80 shadow-2xl p-6 bg-[#e9ecef] rounded-lg">
         <div className="text-center text-3xl mb-4 font-cursive">{status}</div>
         <div className="flex justify-center">
           <Square value={squares[0]} onSquareClick={() => handleClick(0)} highlight={winningPositions.includes(0)} />
@@ -73,7 +73,7 @@ export default function Board() {
           <Square value={squares[8]} onSquareClick={() => handleClick(8)} highlight={winningPositions.includes(8)} />
         </div>
         <button
-          className="mt-4 w-full px-4 py-2 bg-[#588157] text-white font-bold rounded hover:bg-[#6a9b6b] focus:outline-none focus:ring-2 focus:ring-[#588157]"
+          className="mt-4 w-full px-4 py-2 bg-[#6c757d] text-white font-bold rounded hover:bg-[#e9ecef] hover:text-black focus:outline-none focus:ring-2 focus:ring-[#000000]"
           onClick={resetGame}>
           Reset
         </button>
